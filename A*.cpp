@@ -1,5 +1,5 @@
 
-#include "AStar.hpp"
+#include "AStar.h"
 
 #include <algorithm>
 #include <cmath>
